@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url(../img/back3.png);
+    background-size: cover;
+    height: 100vh; 
+    width: 100vw;
+    color: white;
+    overflow: hidden;
+}
+.container{
+    width: 30%;
+    height: 500px;
+    margin: auto;
+    margin-top: 40px;
+}
+.title{
+    background: rgba(88, 79, 255, 0.726);
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 30px;
+    border: 2px solid rgb(255, 255, 255);
+    animation: bor 5s ease infinite;
+}
+span{
+    color: rgb(12, 12, 76);
+}
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 5px 10px;
+}
+.x{
+    background: rgba(3, 33, 118, 0.884);
+    font-size: 100px;
+    width: 140px;
+    height: 140px;  
+    border-radius: 15px;
+    font-weight: bold;
+    font-variant: small-caps;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.x:hover{
+    background: rgb(7, 26, 54);
+}
+.score{
+    background: rgba(19, 153, 220, 0.658);
+    width: 15vw;
+    height: 10vh;
+    margin: auto;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+.score #tt{
+    font-size: 25px;
+    text-align: center;
+    font-weight: 700;
+    color: black;
+}
+.score #xscore::before{
+    content: 'X: ';
+    font-size: 20px;
+    font-weight: 700;
+    padding: 5px 15px;
+}
+.score #oscore::before{
+    content: 'O: ';
+    font-size: 20px;
+    font-weight: 700;
+    padding: 5px 15px;
+}
+footer{
+    position: fixed;
+    bottom: 5px;
+    left: 15px;
+    font-variant: small-caps;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.425);
+}
+@media (max-width:780px){
+    
+    .container{
+        width: 340px;
+    }
+    .x{
+        width: 100px;
+        height: 100px;
+        font-size: 80px;
+    }
+    .score{
+    width: 30vw;
+    height: 12vh; 
+    }
+}
+@keyframes bor{
+    0%{
+        border: 2px solid rgb(255, 255, 255);
+    }
+    25%{
+        border: 2px solid rgb(238, 65, 13);
+    }
+    50%{
+        border: 2px solid rgb(135, 95, 200);
+    }
+    75%{
+        border: 2px solid rgb(156, 158, 25);
+    }
+    100%{
+        border: 2px solid rgb(194, 34, 173);
+    }
+}
